@@ -8,5 +8,6 @@ wezterm_common.tls_servers = {
     bind_address = '192.168.178.54:29290',
   },
 }
+wezterm_common.enable_wayland = false
 
 return wezterm_common

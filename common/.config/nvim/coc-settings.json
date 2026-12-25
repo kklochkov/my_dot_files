@@ -1,7 +1,7 @@
 {
   // run `bazel run @hedron_compile_commands//:refresh_all` to generate compile_commands.json
   // to debug clangd, run :CocCommand workspace.showOutput and select "clangd" from the dropdown
-  "clangd.path": "${cwd}/external/toolchains_llvm~~llvm~llvm_toolchain_llvm/bin/clangd",
+  "clangd.path": "${cwd}/external/toolchains_llvm++llvm+llvm_toolchain/bin/clangd",
   "clangd.semanticHighlighting": true,
   "clangd.enabled": true,
   "clangd.arguments": [
@@ -11,7 +11,7 @@
       "--background-index",
       "--log=verbose",
   // this path must be the same as the one in compile_commands.json
-      "--query-driver=${cwd}/external/toolchains_llvm~~llvm~llvm_toolchain/bin/cc_wrapper.sh"
+      "--query-driver=${cwd}/external/toolchains_llvm++llvm+llvm_toolchain/bin/cc_wrapper.sh"
   ],
   "clangd.inlayHints.enable": false,
   "clangd.fallbackFlags": ["-std=c++17"],
@@ -33,6 +33,12 @@
     "PRESENTVSYNC",
     "SDLK",
     "RGBA",
-    "eigen"
+    "eigen",
+    "rasterization",
+    "bresenham",
+    "Bresenham's",
+    "lerp",
+    "Hodgman",
+    "alignas"
   ]
 }
